@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Farhat</title>
+  <meta name="description" content="Ali Farhat: math, circuits, electronics and music.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #1f1f1f;
+      --muted: #6b6b6b;
+      --accent: #2f6f5e;
+      --line: #e4e1da;
+      --head: "Source Serif 4", Georgia, serif;
+      --body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141614;
+        --text: #e9e7e2;
+        --muted: #9a9a94;
+        --accent: #7cc4a9;
+        --line: #2a2d2a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 72px 24px 64px;
+    }
+    header { margin-bottom: 44px; }
+    h1 {
+      font-family: var(--head);
+      font-weight: 400;
+      font-size: 2.6rem;
+      line-height: 1.15;
+      margin: 0 0 6px;
+    }
+    .tagline { color: var(--muted); margin: 0; }
+    h2 {
+      font-family: var(--head);
+      font-weight: 400;
+      font-size: 1.4rem;
+      margin: 44px 0 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 2px; }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .project { margin-bottom: 20px; }
+    .project p { margin: 0; color: var(--muted); }
+    .muted { color: var(--muted); }
+    ul { margin: 0; padding-left: 20px; }
+    li { padding: 2px 0; }
+    footer {
+      margin-top: 56px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ali Farhat</h1>
+      <p class="tagline">Student into math, circuits, electronics and music</p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        Hi! I'm Ali. I like figuring out how things work, whether that's a differential
+        equation, a circuit on a breadboard, or a song. I like building things that move,
+        light up or make sound, and I write a bit of code to make them do what I want.
+      </p>
+    </section>
+
+    <section>
+      <h2>Interests</h2>
+      <p>
+        Differential equations, multivariable calculus, circuits and electronics, robotics,
+        making music, art, and programming.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Self-guiding classroom robot</h3>
+        <p>A robot that guides people from one classroom to another on the same floor, finding its own way between rooms.</p>
+      </div>
+      <p class="muted">More projects coming as I put them on GitHub.</p>
+    </section>
+
+    <section>
+      <h2>Currently learning</h2>
+      <ul>
+        <li>Ordinary differential equations</li>
+        <li>Calculus III</li>
+        <li>Circuit analysis</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <p><a href="https://github.com/alifarhat07">GitHub</a></p>
+    </section>
+
+    <footer>Last updated December 2026</footer>
+  </main>
+</body>
+</html>
